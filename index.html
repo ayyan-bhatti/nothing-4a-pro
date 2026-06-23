@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nothing Phone (4a) — Pure Instinct</title>
+  <meta name="description" content="Nothing Phone (4a) — Stripped back. Souped up. Experience the transparent design revolution with the Glyph Interface, powered by MediaTek Dimensity 7300." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23D71921'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ LOADING SCREEN ═══════════════════════ -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__ring"></div>
+      <div class="loader__dot"></div>
+      <span class="loader__text">NOTHING</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo" id="nav-logo">
+        <svg viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="navbar__logo-svg">
+          <text x="0" y="18" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="currentColor" letter-spacing="4">NOTHING</text>
+        </svg>
+      </a>
+      <div class="navbar__links">
+        <a href="#design" class="navbar__link" id="nav-design">Design</a>
+        <a href="#features" class="navbar__link" id="nav-features">Features</a>
+        <a href="#specs" class="navbar__link" id="nav-specs">Specs</a>
+        <a href="#glyph" class="navbar__link" id="nav-glyph">Glyph</a>
+      </div>
+      <a href="#cta" class="navbar__cta" id="nav-buy">Pre-Order</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ FULLSCREEN VIDEO HERO ═══════════════════════ -->
+  <section id="hero" class="video-hero">
+    <!-- The scroll-scrubbed video fills the entire viewport -->
+    <div class="video-hero__sticky">
+      <!-- Fullscreen video background -->
+      <div class="video-hero__video-wrap">
+        <video
+          id="scrub-video"
+          src="/images/nothing.mp4"
+          muted
+          playsinline
+          preload="auto"
+          class="video-hero__video"
+        ></video>
+        <!-- Cinematic overlays -->
+        <div class="video-hero__gradient-top"></div>
+        <div class="video-hero__gradient-bottom"></div>
+        <div class="video-hero__side-fade"></div>
+      </div>
+
+      <!-- Hero text — visible at the start, fades on scroll -->
+      <div class="video-hero__content" id="hero-content">
+        <div class="video-hero__badge" id="hero-badge">
+          <span class="video-hero__badge-dot"></span>
+          Phone (4a)
+        </div>
+        <h1 class="video-hero__title" id="hero-title">
+          <span class="video-hero__title-line" id="title-line-1">Pure</span>
+          <span class="video-hero__title-line video-hero__title-line--accent" id="title-line-2">Instinct<span class="video-hero__title-period">.</span></span>
+        </h1>
+        <p class="video-hero__subtitle" id="hero-subtitle">
+          Stripped back. Souped up. The most transparent phone ever made.
+        </p>
+        <div class="video-hero__cta-row" id="hero-cta-row">
+          <a href="#cta" class="btn btn--primary" id="hero-learn-more">Explore</a>
+          <a href="#specs" class="btn btn--ghost" id="hero-specs-btn">
+            <span>View Specs</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll-dependent text overlays -->
+      <div class="video-hero__reveal-text video-hero__reveal-text--left" id="wipe-text-top">
+        <span class="video-hero__label">EXTERIOR</span>
+        <h2>Perfectly<br/>Nothing.</h2>
+        <p>A design so intentional, every element earns its place.</p>
+      </div>
+      <div class="video-hero__reveal-text video-hero__reveal-text--right" id="wipe-text-bottom">
+        <span class="video-hero__label">INTERIOR</span>
+        <h2>Beautifully<br/>Everything.</h2>
+        <p>900+ components. Zero wasted. See what makes it tick.</p>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="video-hero__scroll-hint" id="scroll-hint">
+        <div class="video-hero__scroll-line"></div>
+        <span>Scroll to reveal</span>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="video-hero__progress" id="wipe-progress">
+        <div class="video-hero__progress-fill" id="wipe-progress-fill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FEATURES BANNER ═══════════════════════ -->
+  <section id="features-intro" class="features-intro">
+    <div class="features-intro__inner">
+      <span class="section-label" id="features-label">WHAT'S INSIDE</span>
+      <h2 class="section-title" id="features-title">Built Different.<br/>Literally.</h2>
+      <p class="section-desc" id="features-desc">Every detail, every component, every pixel — obsessively engineered for the essential experience.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ BENTO GRID ═══════════════════════ -->
+  <section id="features" class="bento">
+    <div class="bento__grid">
+      <!-- Camera Card — Large -->
+      <div class="bento__card bento__card--large" id="bento-camera">
+        <div class="bento__card-visual">
+          <img src="/images/phone-camera.png" alt="50MP Dual Camera" class="bento__card-img" draggable="false" />
+          <div class="bento__card-overlay"></div>
+        </div>
+        <div class="bento__card-content">
+          <span class="bento__card-label">CAMERA SYSTEM</span>
+          <h3 class="bento__card-title">50MP Dual<br/>Camera</h3>
+          <p class="bento__card-desc">Sony IMX890 sensor. OIS. Ultra-wide. Night mode that sees in the dark.</p>
+        </div>
+      </div>
+
+      <!-- Display Card -->
+      <div class="bento__card bento__card--tall" id="bento-display">
+        <div class="bento__card-visual">
+          <img src="/images/phone-display.png" alt="AMOLED Display" class="bento__card-img" draggable="false" />
+          <div class="bento__card-overlay"></div>
+        </div>
+        <div class="bento__card-content">
+          <span class="bento__card-label">DISPLAY</span>
+          <h3 class="bento__card-title">6.7" AMOLED</h3>
+          <p class="bento__card-desc">120Hz adaptive. 2400 nits peak. HDR10+.</p>
+        </div>
+      </div>
+
+      <!-- Processor Card -->
+      <div class="bento__card" id="bento-processor">
+        <div class="bento__card-visual">
+          <img src="/images/phone-processor.png" alt="Dimensity 7300" class="bento__card-img" draggable="false" />
+          <div class="bento__card-overlay"></div>
+        </div>
+        <div class="bento__card-content">
+          <span class="bento__card-label">PERFORMANCE</span>
+          <h3 class="bento__card-title">Dimensity 7300</h3>
+          <p class="bento__card-desc">4nm. Flagship-grade AI. Butter-smooth.</p>
+        </div>
+      </div>
+
+      <!-- Battery Card -->
+      <div class="bento__card" id="bento-battery">
+        <div class="bento__card-visual bento__card-visual--battery">
+          <div class="bento__battery-anim">
+            <div class="bento__battery-ring" id="battery-ring">
+              <svg viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="85" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="6" />
+                <circle cx="100" cy="100" r="85" fill="none" stroke="url(#batteryGrad)" stroke-width="6" stroke-dasharray="534" stroke-dashoffset="534" stroke-linecap="round" id="battery-circle" />
+                <defs>
+                  <linearGradient id="batteryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#D71921" />
+                    <stop offset="100%" stop-color="#ffffff" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="bento__battery-percent" id="battery-percent">0%</span>
+            </div>
+          </div>
+        </div>
+        <div class="bento__card-content">
+          <span class="bento__card-label">BATTERY</span>
+          <h3 class="bento__card-title">5,000 mAh</h3>
+          <p class="bento__card-desc">45W fast charge. All day. Every day.</p>
+        </div>
+      </div>
+
+      <!-- Glyph Interface Card — Wide -->
+      <div class="bento__card bento__card--wide" id="bento-glyph">
+        <div class="bento__card-visual">
+          <img src="/images/phone-glyph.png" alt="Glyph Interface" class="bento__card-img" draggable="false" />
+          <div class="bento__card-overlay"></div>
+        </div>
+        <div class="bento__card-content">
+          <span class="bento__card-label">GLYPH INTERFACE</span>
+          <h3 class="bento__card-title">Light. Redefined.</h3>
+          <p class="bento__card-desc">Custom LED patterns for calls, notifications, and music visualization. Over 16 million combinations.</p>
+        </div>
+      </div>
+
+      <!-- Side Profile Card -->
+      <div class="bento__card" id="bento-design-card">
+        <div class="bento__card-visual">
+          <img src="/images/phone-side.png" alt="Ultra-thin profile" class="bento__card-img" draggable="false" />
+          <div class="bento__card-overlay"></div>
+        </div>
+        <div class="bento__card-content">
+          <span class="bento__card-label">DESIGN</span>
+          <h3 class="bento__card-title">7.6mm Thin</h3>
+          <p class="bento__card-desc">Recycled aluminium. 100% transparent back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SPECS SECTION ═══════════════════════ -->
+  <section id="specs" class="specs">
+    <div class="specs__inner">
+      <span class="section-label" id="specs-label">SPECIFICATIONS</span>
+      <h2 class="section-title" id="specs-title">The Numbers<br/>That Matter.</h2>
+
+      <div class="specs__grid" id="specs-grid">
+        <div class="specs__item" id="spec-display">
+          <div class="specs__item-number">6.7"</div>
+          <div class="specs__item-label">AMOLED Display</div>
+          <div class="specs__item-detail">120Hz · 2400 nits · HDR10+</div>
+        </div>
+        <div class="specs__item" id="spec-processor">
+          <div class="specs__item-number">4nm</div>
+          <div class="specs__item-label">Dimensity 7300</div>
+          <div class="specs__item-detail">8-core · AI Engine · 5G</div>
+        </div>
+        <div class="specs__item" id="spec-camera">
+          <div class="specs__item-number">50MP</div>
+          <div class="specs__item-label">Main Camera</div>
+          <div class="specs__item-detail">Sony IMX890 · OIS · f/1.88</div>
+        </div>
+        <div class="specs__item" id="spec-battery">
+          <div class="specs__item-number">5000</div>
+          <div class="specs__item-label">mAh Battery</div>
+          <div class="specs__item-detail">45W wired · 15W wireless</div>
+        </div>
+        <div class="specs__item" id="spec-ram">
+          <div class="specs__item-number">12GB</div>
+          <div class="specs__item-label">LPDDR5 RAM</div>
+          <div class="specs__item-detail">256GB UFS 3.1 storage</div>
+        </div>
+        <div class="specs__item" id="spec-os">
+          <div class="specs__item-number">3.0</div>
+          <div class="specs__item-label">Nothing OS</div>
+          <div class="specs__item-detail">3 years updates · Pure Android</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ GLYPH SECTION ═══════════════════════ -->
+  <section id="glyph" class="glyph-section">
+    <div class="glyph-section__inner">
+      <div class="glyph-section__visual" id="glyph-visual">
+        <img src="/images/phone-glyph.png" alt="Glyph Interface illuminated" class="glyph-section__img" draggable="false" />
+        <div class="glyph-section__particles" id="glyph-particles"></div>
+      </div>
+      <div class="glyph-section__content" id="glyph-content">
+        <span class="section-label">GLYPH INTERFACE</span>
+        <h2 class="section-title">Your Phone.<br/>Your Light.</h2>
+        <p class="section-desc">Unique LED patterns that let you know who's calling without flipping your phone. Compose custom ringtones. Visualize music. Timer progress bars. Essential notifications — without the distraction.</p>
+        <div class="glyph-section__features">
+          <div class="glyph-section__feature" id="glyph-feat-1">
+            <div class="glyph-section__feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15.05 5A5 5 0 0 1 19 8.95M15.05 1A9 9 0 0 1 23 8.94M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Caller ID</h4>
+              <p>Custom patterns for contacts</p>
+            </div>
+          </div>
+          <div class="glyph-section__feature" id="glyph-feat-2">
+            <div class="glyph-section__feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Music Viz</h4>
+              <p>LEDs react to your beats</p>
+            </div>
+          </div>
+          <div class="glyph-section__feature" id="glyph-feat-3">
+            <div class="glyph-section__feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>Timers</h4>
+              <p>Visual progress on the back</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA SECTION ═══════════════════════ -->
+  <section id="cta" class="cta-section">
+    <div class="cta-section__inner">
+      <div class="cta-section__glow"></div>
+      <span class="section-label" id="cta-label">AVAILABLE NOW</span>
+      <h2 class="cta-section__title" id="cta-title">
+        Ready to see<br/>through everything?
+      </h2>
+      <p class="cta-section__price" id="cta-price">
+        Starting at <span class="cta-section__price-value">$349</span>
+      </p>
+      <div class="cta-section__buttons" id="cta-buttons">
+        <a href="#" class="btn btn--primary btn--large" id="cta-preorder">Pre-Order Now</a>
+        <a href="#" class="btn btn--ghost btn--large" id="cta-notify">Get Notified</a>
+      </div>
+      <div class="cta-section__colors" id="cta-colors">
+        <button class="cta-section__color cta-section__color--white active" id="color-white" aria-label="White"></button>
+        <button class="cta-section__color cta-section__color--dark" id="color-dark" aria-label="Dark Grey"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <svg viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="footer__logo-svg">
+          <text x="0" y="18" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="currentColor" letter-spacing="4">NOTHING</text>
+        </svg>
+        <p>The most transparent phone ever made.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h5>Products</h5>
+          <a href="#">Phone (4a)</a>
+          <a href="#">Phone (3)</a>
+          <a href="#">Ear (3)</a>
+          <a href="#">CMF</a>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Community</a>
+        </div>
+        <div class="footer__col">
+          <h5>Support</h5>
+          <a href="#">Contact</a>
+          <a href="#">Warranty</a>
+          <a href="#">Repairs</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Nothing Technology Limited. All rights reserved.</p>
+        <div class="footer__socials">
+          <a href="#" id="social-x" aria-label="X (Twitter)">𝕏</a>
+          <a href="#" id="social-ig" aria-label="Instagram">IG</a>
+          <a href="#" id="social-yt" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════ CURSOR FOLLOWER ═══════════════════════ -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
